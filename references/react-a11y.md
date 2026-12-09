@@ -116,8 +116,12 @@ function useFocusOnRouteChange() {
 
 ```bash
 # Install eslint plugin
-# add to the project's dev dependencies: eslint-plugin-jsx-a11y (Install testing library with a11y queries)
-# add to the project's dev dependencies: @testing-library/jest-dom @testing-library/react (Install axe-core for integration tests)
+# add to the project's dev dependencies: eslint-plugin-jsx-a11y
+
+# Testing library with a11y queries
+# add to the project's dev dependencies: @testing-library/jest-dom @testing-library/react
+
+# axe-core for integration tests
 # add to the project's dev dependencies: @axe-core/react (dev overlay)
 # add to the project's dev dependencies: jest-axe (jest integration)
 ```
