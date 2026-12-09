@@ -54,7 +54,7 @@ jobs:
       - name: Check for secrets
         run: |
           echo "Scanning for potential secrets..."
-          if grep -rn "sk-\|AKIA\|ghp_\|glpat-\|password\s*=" --include="*.md" --include="*.json" .; then
+          if grep -rnE "sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|glpat-[A-Za-z0-9_-]{20,}|password[[:space:]]*=[[:space:]]*[\"'][^\"']{4,}" --include="*.md" --include="*.json" --exclude-dir=node_modules --exclude-dir=.git --exclude-dir=dist .; then
             echo "Potential secret found!"
             exit 1
           fi

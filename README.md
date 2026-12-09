@@ -84,6 +84,14 @@ The skill activates when you mention any of the following:
 - WAI-ARIA Authoring Practices Guide (APG) patterns
 - Section 508 (US), European Accessibility Act (EAA), ADA compliance mapping
 
+## Data and privacy
+
+- The skill collects nothing and sends nothing.
+- Claude reads the source files or the page you name. It writes a report only where you ask.
+- A report can quote your code and file paths. Read it before you share it or commit it to a public repository.
+- An audit from source code cannot replace testing with real assistive technology and real users. The report says which checks need a person.
+- Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
+
 ## License
 
-MIT
+CC0-1.0. See `LICENSE`.

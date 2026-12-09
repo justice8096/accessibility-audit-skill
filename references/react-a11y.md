@@ -18,7 +18,7 @@ React supports all ARIA attributes natively in JSX. Unlike most React DOM proper
 The gold standard for accessible React components. Provides hooks implementing WAI-ARIA APG patterns with zero visual styling.
 
 ```bash
-npm install react-aria react-stately
+# add to the project's dependencies: react-aria react-stately
 ```
 
 Key hooks:
@@ -116,14 +116,14 @@ function useFocusOnRouteChange() {
 
 ```bash
 # Install eslint plugin
-npm install eslint-plugin-jsx-a11y --save-dev
+# add to the project's dev dependencies: eslint-plugin-jsx-a11y
 
-# Install testing library with a11y queries
-npm install @testing-library/jest-dom @testing-library/react --save-dev
+# Testing library with a11y queries
+# add to the project's dev dependencies: @testing-library/jest-dom @testing-library/react
 
-# Install axe-core for integration tests
-npm install @axe-core/react --save-dev  # dev overlay
-npm install jest-axe --save-dev          # jest integration
+# axe-core for integration tests
+# add to the project's dev dependencies: @axe-core/react (dev overlay)
+# add to the project's dev dependencies: jest-axe (jest integration)
 ```
 
 ### eslint-plugin-jsx-a11y Rules (enable all)
