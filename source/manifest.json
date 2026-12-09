@@ -1,10 +1,10 @@
 {
   "metadata": {
     "name": "Accessibility Audit",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Run comprehensive WCAG 2.2 accessibility audits with severity-based findings, evidence collection, remediation guidance, and framework-specific fixes for Angular and React",
     "author": "Justice",
-    "license": "MIT",
+    "license": "CC0-1.0",
     "repository": "https://github.com/justice8096/accessibility-audit-skill",
     "keywords": ["accessibility", "WCAG", "a11y", "audit", "Section 508", "ADA", "EAA", "screen reader", "keyboard navigation", "ARIA"]
   },

@@ -1,0 +1,3 @@
+# Sections removed from the directory edition. Each line: file :: Heading
+README.md :: Installation
+README.md :: File Structure
