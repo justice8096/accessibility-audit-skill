@@ -1,0 +1,13 @@
+{
+  "name": "accessibility-audit",
+  "version": "1.1.0",
+  "description": "Guides Claude through a WCAG 2.2 Level AA accessibility audit of web code, with findings by severity, evidence, a remediation roadmap, and framework checks for Angular and React.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/accessibility-audit-skill",
+  "repository": "https://github.com/justice8096/accessibility-audit-skill",
+  "keywords": ["accessibility", "wcag", "a11y", "audit", "aria", "angular", "react"]
+}
